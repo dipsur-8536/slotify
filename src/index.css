@@ -1,0 +1,357 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === SMARTPARK PROFESSIONAL COLOR SYSTEM === */
+@layer base {
+  :root {
+    /* Primary Brand Colors - Deep Ocean Blue */
+    --sp-primary-50: #e6f2ff;
+    --sp-primary-100: #bae0ff;
+    --sp-primary-200: #7cc4fa;
+    --sp-primary-300: #47a3f3;
+    --sp-primary-400: #2186eb;
+    --sp-primary-500: #0967d2;
+    --sp-primary-600: #0552b5;
+    --sp-primary-700: #03449e;
+    --sp-primary-800: #01337d;
+    --sp-primary-900: #002159;
+    
+    /* Secondary Colors - Emerald Green */
+    --sp-secondary-50: #e6faf0;
+    --sp-secondary-100: #b3f0d4;
+    --sp-secondary-200: #80e6b8;
+    --sp-secondary-300: #4ddc9c;
+    --sp-secondary-400: #2dd884;
+    --sp-secondary-500: #10b981;
+    --sp-secondary-600: #0e9f6e;
+    --sp-secondary-700: #0a7c54;
+    --sp-secondary-800: #085d3f;
+    --sp-secondary-900: #064429;
+    
+    /* Accent Colors - Sunset Orange */
+    --sp-accent-50: #fff4e6;
+    --sp-accent-100: #ffe0b3;
+    --sp-accent-200: #ffcc80;
+    --sp-accent-300: #ffb74d;
+    --sp-accent-400: #ffa726;
+    --sp-accent-500: #ff9800;
+    --sp-accent-600: #fb8c00;
+    --sp-accent-700: #f57c00;
+    --sp-accent-800: #ef6c00;
+    --sp-accent-900: #e65100;
+    
+    /* Purple Accent - Premium Features */
+    --sp-purple-50: #f3e8ff;
+    --sp-purple-100: #e0c7ff;
+    --sp-purple-200: #cca6ff;
+    --sp-purple-300: #b885ff;
+    --sp-purple-400: #a469ff;
+    --sp-purple-500: #904dff;
+    --sp-purple-600: #7c3aed;
+    --sp-purple-700: #6929c4;
+    --sp-purple-800: #55199a;
+    --sp-purple-900: #410e75;
+    
+    /* Slate/Dark - UI Elements */
+    --sp-slate-50: #f8fafc;
+    --sp-slate-100: #f1f5f9;
+    --sp-slate-200: #e2e8f0;
+    --sp-slate-300: #cbd5e1;
+    --sp-slate-400: #94a3b8;
+    --sp-slate-500: #64748b;
+    --sp-slate-600: #475569;
+    --sp-slate-700: #334155;
+    --sp-slate-800: #1e293b;
+    --sp-slate-900: #0f172a;
+    
+    /* Neutral Grays - Backgrounds */
+    --sp-gray-50: #fafbfc;
+    --sp-gray-100: #f3f4f6;
+    --sp-gray-200: #e5e7eb;
+    --sp-gray-300: #d1d5db;
+    --sp-gray-400: #9ca3af;
+    --sp-gray-500: #6b7280;
+    --sp-gray-600: #4b5563;
+    --sp-gray-700: #374151;
+    --sp-gray-800: #1f2937;
+    --sp-gray-900: #111827;
+    
+    /* Success, Warning, Error States */
+    --sp-success: #10b981;
+    --sp-warning: #f59e0b;
+    --sp-error: #ef4444;
+    --sp-info: #3b82f6;
+  }
+}
+
+@layer base {
+  * {
+    border-color: #e5e7eb;
+  }
+
+  .dark * {
+    border-color: #374151;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #fafbfc;
+    color: #1f2937;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+  }
+
+  .dark body {
+    background-color: #0f172a;
+    color: #f8fafc;
+  }
+  
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* === SMARTPARK PROFESSIONAL GRADIENT SYSTEM === */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #0967d2 0%, #2186eb 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.bg-gradient-secondary {
+  background: linear-gradient(135deg, #10b981 0%, #0e9f6e 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.bg-gradient-hero {
+  background: linear-gradient(135deg, #0967d2 0%, #7c3aed 50%, #904dff 100%);
+}
+
+.bg-gradient-warm {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+}
+
+.bg-gradient-cool {
+  background: linear-gradient(135deg, #0967d2 0%, #10b981 100%);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(135deg, #7c3aed 0%, #904dff 100%);
+}
+
+.bg-gradient-sunset {
+  background: linear-gradient(135deg, #ff9800 0%, #904dff 100%);
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #0967d2 0%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: text-shimmer 3s ease-in-out infinite;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-green {
+  background: linear-gradient(135deg, #10b981 0%, #0e9f6e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes text-shimmer {
+  0%, 100% {
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+  50% {
+    -webkit-text-fill-color: rgba(37, 99, 235, 0.8);
+  }
+}
+
+/* === GLASSMORPHISM & GLASS EFFECTS === */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass {
+  background: rgba(30, 30, 40, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Navigation item styles */
+.nav-item {
+  position: relative;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+  color: #4b5563;
+}
+
+.dark .nav-item {
+  color: #9ca3af;
+}
+
+.nav-item:hover {
+  color: #0967d2;
+  background-color: rgba(9, 103, 210, 0.1);
+}
+
+.dark .nav-item:hover {
+  color: #60a5fa;
+  background-color: rgba(9, 103, 210, 0.1);
+}
+
+.nav-item.active {
+  color: #0967d2;
+  font-weight: 600;
+}
+
+.dark .nav-item.active {
+  color: #60a5fa;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Button styles */
+.btn-secondary {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+}
+
+.dark .btn-secondary {
+  background-color: #1f2937;
+  color: #f8fafc;
+  border: 1px solid #374151;
+}
+
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+.dark .btn-secondary:hover {
+  background-color: #374151;
+}
+
+/* Badge styles */
+.badge-new {
+  background: linear-gradient(135deg, #0967d2, #7c3aed);
+  color: white;
+}
+
+/* Color transition classes */
+.color-transition-primary {
+  transition: color 0.3s ease;
+}
+
+.color-transition-primary:hover {
+  color: #0967d2;
+}
+
+.dark .color-transition-primary:hover {
+  color: #60a5fa;
+}
+
+/* Animation classes */
+.animate-slide-in-up {
+  animation: slide-in-up 0.6s ease-out forwards;
+}
+
+@keyframes slide-in-up {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-down {
+  animation: fade-in-down 0.6s ease-out forwards;
+}
+
+@keyframes fade-in-down {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-bounce-soft {
+  animation: bounce-soft 2s infinite;
+}
+
+@keyframes bounce-soft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Transition classes */
+.transition-smooth {
+  transition: all 0.3s ease;
+}
+
+.transition-fast {
+  transition: all 0.15s ease;
+}
+
+.transition-slow {
+  transition: all 0.5s ease;
+}

@@ -1,0 +1,150 @@
+/* Background image wrapper */
+.parking-bg {
+  background-image: url("/Peak.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: #0a0f1f;
+  padding: 40px 0;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ===========================
+   DARK MODE CARD
+=========================== */
+.peak-container {
+  background: #0d0f17; /* matte dark */
+  padding: 40px;
+  border-radius: 18px;
+  max-width: 1150px;
+  margin: 20px auto;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.75),
+    0 0 20px rgba(93, 135, 255, 0.18); /* soft neon glow */
+
+  color: #e5e7eb;
+}
+
+.peak-container h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+/* ===========================
+   SELECT DROPDOWN
+=========================== */
+.day-selector {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.day-selector select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #1a1d29;
+  border: 1px solid #3a3f51;
+  color: #e5e7eb;
+}
+
+.day-selector select:focus {
+  outline: none;
+  border-color: #6a8bff;
+  box-shadow: 0 0 8px rgba(106, 139, 255, 0.4);
+}
+
+/* ===========================
+   CHART GRID - DARK THEME
+=========================== */
+.chart-container {
+  width: 100%;
+  height: 320px !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between;
+
+  padding: 12px 6px;
+  border-radius: 10px;
+
+  background: #131622;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-sizing: border-box;
+}
+
+/* Each bar slot */
+.bar-wrapper {
+  width: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: scaleY(2.4);
+  transform-origin: bottom;
+}
+
+/* Actual bar */
+.bar {
+  width: 100%;
+  background: #4f7aff;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.5s ease;
+  min-height: 3px;
+}
+
+/* Max hour — bright neon green */
+.bar-max {
+  background: #00e676 !important;
+}
+
+/* Min hour — neon blue */
+.bar-min {
+  background: #448aff !important;
+}
+
+/* Hour numbers */
+.bar-label {
+  font-size: 10px;
+  margin-top: 4px;
+  color: #c5c7d3;
+}
+
+/* ===========================
+   PREDICTION BOX - DARK
+=========================== */
+.prediction-box {
+  background: rgba(59, 130, 246, 0.12);
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 5px solid #3b82f6;
+  margin-bottom: 15px;
+}
+
+.prediction-box h3 {
+  margin: 0 0 10px;
+  color: #e5e7eb;
+}
+
+.prediction-text {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #d3d7e2;
+}
+
+/* ===========================
+   WARNING BOXES
+=========================== */
+.warning-box .warning {
+  background: rgba(255, 180, 70, 0.14);
+  border-left: 4px solid #fbbf24;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  color: #f7d6a8;
+}
+

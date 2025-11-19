@@ -1,0 +1,260 @@
+/* Full Page Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+}
+
+/* FULL SCREEN BACKGROUND OUTSIDE */
+.booking-bg-full {
+  background-image: url("booking.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+/* MAIN PAGE WRAPPER (no background here) */
+.booking-page {
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Titles */
+.main-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #ffffff; /* White */
+}
+
+
+.sub-title {
+  text-align: center;
+  font-size: 17px;
+  color: #f1f1f1;  /* Light for dark backgrounds */
+  margin-bottom: 30px;
+}
+
+/* Grid Layout */
+.booking-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+/* Card Design */
+.card {
+  background: rgba(0, 0, 0, 0.885); /* dark glass card */
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.815);
+  backdrop-filter: blur(10px); /* keeps glass effect */
+  color: #fff; /* make text readable */
+}
+.card h2,
+.card label,
+.card p,
+.card .address,
+.card input,
+.card select {
+  color: #fff !important;
+}
+
+input, select {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+input::placeholder {
+  color: #e5e5e5;
+}
+
+
+.card h2 {
+  margin: 0 0 15px;
+}
+
+/* Parking Info */
+.address {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  color: #444;
+  font-size: 16px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 15px;
+}
+
+.info-grid label {
+  font-size: 13px;
+  color: #666;
+}
+
+.info-grid p {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Form */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.full-row {
+  grid-column: span 2;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* Button */
+.button-primary {
+  grid-column: span 2;
+  padding: 14px;
+  background: #6a0dad; /* Purple base */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.25s;
+
+  /* Neon Glow */
+  box-shadow: 
+    0 0 8px #b32aff,
+    0 0 16px #b32aff,
+    0 0 24px #b32aff;
+}
+
+.button-primary:hover {
+  background: #7d12ff;
+  box-shadow: 
+    0 0 12px #c14bff,
+    0 0 22px #c14bff,
+    0 0 32px #c14bff;
+}
+
+
+.button-primary:hover {
+  text-shadow: 0 0 8px #e29cff;
+}
+
+
+/* Price Summary */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.summary-total {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  width: 90%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  animation: pop 0.3s ease;
+}
+
+.success-checkmark {
+  font-size: 60px;
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.close-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Animation */
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-primary {
+    grid-column: span 1;
+  }
+}
